@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "title": "Learn NestJS basics",
+    "completed": false
+  },
+  {
+    "id": 2,
+    "title": "Updating the task check",
+    "completed": true
+  },
+  {
+    "id": 3,
+    "title": "Test endpoints with Postman",
+    "completed": false
+  },
+  {
+    "id": 4,
+    "title": "testing the creation of  tasks",
+    "completed": false
+  },
+  {
+    "id": 5,
+    "title": "testing patch",
+    "completed": true
+  }
+]

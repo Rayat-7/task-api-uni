@@ -1,0 +1,23 @@
+Project Overview
+Your task is to build a Task Management API built with NestJS.
+It allows users to create, view, update, and delete tasks.
+You will need to implement controllers, services, modules, and database integration/file integration[Use whichever is convenient for you, for quiz use file/textfile].
+
+Features
+•	Modular NestJS architecture
+•	CRUD operations for tasks
+•	Validation with class-validator
+•	Error handling 
+
+Tech Stack
+•	Framework: NestJS (TypeScript)
+•	Database: Use whichever is convenient for you {mainly text file for quiz}
+•	Validation: class-validator / class-transformer
+
+Example API Endpoints
+Method	Endpoint	Description
+GET	/tasks	Get all tasks
+GET	/tasks/:id	Get a single task
+POST	/tasks	Create a new task
+PATCH	/tasks/:id	Update a task title
+DELETE	/tasks/:id	Delete a task
